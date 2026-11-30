@@ -6,6 +6,7 @@
   <img src="https://img.shields.io/badge/SQLite-AES--256--GCM%20加密-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite Encrypted" />
   <img src="https://img.shields.io/badge/协议-OpenAI%20%7C%20Responses%20%7C%20Anthropic-6366F1?style=flat-square" alt="Protocols" />
   <img src="https://img.shields.io/badge/开源协议-MIT-blue?style=flat-square" alt="MIT License" />
+  <a href="https://t.me/yyds5679"><img src="https://img.shields.io/badge/Telegram-@yyds5679-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
 </p>
 
 ## 程序简介
@@ -179,6 +180,13 @@ loomy-gateway/
 
 ---
 
+## 交流与联系
+
+- **Telegram**：[@yyds5679](https://t.me/yyds5679)
+- **问题反馈与建议**：欢迎直接提交 [GitHub Issues](https://github.com/divinegmannligi-bit/loomy-gateway/issues)
+
+---
+
 ## 致谢与开源协议
 
 - **协议与思路致谢**：上游接口协议分析参考自开源项目 [`Patrick130306/loomy2api`](https://github.com/Patrick130306/loomy2api)，在此向原作者表示感谢。
@@ -195,4 +203,4 @@ loomy-gateway/
 > 2. **与官方无任何关联**：本项目为社区独立二次开发作品，与科大讯飞（iFLYTEK）、Loomy 官方及其他任何大模型厂商不存在任何隶属、合作、授权或背书关系。
 > 3. **严禁违法与违规用途**：严禁将本项目用于任何违反国家法律法规、侵害第三方合法权益、破坏平台正常运行秩序、批量滥用资源或未经授权的商业转售等行为。
 > 4. **合规与风险自负**：使用者在部署与运行本项目时，须自行遵守目标服务提供商的用户协议（ToS）、API 使用条款及所在地区的法律法规；因使用本项目导致的账号封禁、额度损失、数据泄露或任何直接/间接法律责任与经济损失，均由使用者自行承担，项目作者及贡献者概不负责。
-> 5. **合规删除机制**：如相关权利方认为本项目涉及权益争议，请通过 GitHub Issue 与作者联系，我们将在核实后第一时间配合处理或下架相关内容。
+> 5. **合规删除机制**：如相关权利方认为本项目涉及权益争议，请通过 GitHub Issue 或 Telegram [@yyds5679](https://t.me/yyds5679) 与作者联系，我们将在核实后第一时间配合处理或下架相关内容。
