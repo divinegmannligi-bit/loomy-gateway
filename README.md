@@ -1,6 +1,13 @@
 # Loomy Gateway · Go 安全重构多协议 AI 网关
 
 <p align="center">
+  <b>简体中文</b> ·
+  <a href="./README.en.md">English</a> ·
+  <a href="./README.zh-TW.md">繁體中文</a> ·
+  <a href="./README.ja.md">日本語</a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Go-单二进制零依赖-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/Vue%203-动态交互控制台-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3" />
   <img src="https://img.shields.io/badge/SQLite-AES--256--GCM%20加密-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite Encrypted" />
