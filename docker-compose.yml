@@ -1,0 +1,18 @@
+services:
+  loomy-gateway:
+    build: .
+    container_name: loomy-gateway
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:17890:17890"
+    environment:
+      LOOMY_HOST: "0.0.0.0"
+      LOOMY_DATA_DIR: "/app/data"
+      # Set to "false" only when testing over plain HTTP without HTTPS reverse proxy
+      LOOMY_COOKIE_SECURE: "false"
+      # Optional: pre-seed custom admin path / initial credentials on first boot
+      # LOOMY_ADMIN_PATH: "/console-custom"
+      # LOOMY_ADMIN_USER: "admin"
+      # LOOMY_ADMIN_PASS: "ChangeMeStrongPass123!"
+    volumes:
+      - ./data:/app/data

@@ -1,0 +1,23 @@
+# Build artifacts & local runtime data
+/build/
+/data/
+/config.json
+/loomy-gateway
+/loomy-gateway.exe
+*.db
+*.db-shm
+*.db-wal
+*.db.bak*
+*.gz
+*.log
+
+# Frontend dependencies & env
+web/node_modules/
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
